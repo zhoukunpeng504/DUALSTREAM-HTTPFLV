@@ -1,0 +1,10 @@
+# Go build outputs
+/dualstream-httpflv
+*.test
+*.out
+/coverage/
+
+# Editors and local files
+.DS_Store
+.idea/
+.vscode/
